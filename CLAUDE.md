@@ -348,7 +348,7 @@ From the concept image Chris provided:
 - **PLAN.md**: The original implementation plan (historical: the code is the reference now)
 - **FUTURE_CUSTOMIZATIONS.md**: The original case for forking egui_node_graph2 (historical: the fork is done)
 - **docs/**: The user manual, one page per module
-- **Claude's Vault**: `~\OneDrive\Documents\Claude's Vault`; `Modular Synth Project - 2026-01-20.md` has the early project context, and the `Soba ...` notes the later work
+- **Claude's Vault** (location in your global `CLAUDE.md`): `Modular Synth Project - 2026-01-20.md` has the early project context, and the `Soba ...` notes the later work
 
 <!-- claims:begin (from chrischaps/Dashboard skills/setup-claims; re-run its install.sh to update) -->
 ## Claiming issues
